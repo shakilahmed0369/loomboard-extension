@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Melanote Clipper - Authorizing...</title>
+  <style>
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;
+      background: #F7F8FA;
+      color: #1E293B;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      height: 100vh;
+      margin: 0;
+    }
+    .card {
+      background: #FFFFFF;
+      border: 1px solid #E2E4E8;
+      border-radius: 12px;
+      padding: 32px;
+      text-align: center;
+      max-width: 380px;
+      box-shadow: 0 4px 12px rgba(0, 0, 0, 0.05);
+    }
+    .logo-container {
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      margin: 0 auto 16px;
+    }
+    .brand-logo {
+      display: block;
+      filter: drop-shadow(0 4px 12px rgba(0, 0, 0, 0.08));
+    }
+    h2 {
+      margin: 0 0 8px;
+      font-size: 18px;
+    }
+    p {
+      color: #64748B;
+      font-size: 14px;
+      margin: 0;
+    }
+    .spinner {
+      margin: 16px auto 0;
+      width: 24px;
+      height: 24px;
+      border: 3px solid #EDF0F3;
+      border-top-color: #F05A28;
+      border-radius: 50%;
+      animation: spin 0.8s linear infinite;
+    }
+    @keyframes spin {
+      to { transform: rotate(360deg); }
+    }
+  </style>
+</head>
+<body>
+  <div class="card">
+    <div class="logo-container">
+      <svg class="brand-logo" viewBox="0 0 199.2 186.65" width="48" height="48" fill="none" aria-hidden="true">
+        <path
+          fill="#423939"
+          d="m93.08,186.61c-21.06,0-42.12-.05-63.18.03-6.04.02-11.45-1.76-14.35-7.05-2.04-3.72-3-8.3-3.45-12.6-3.55-34.06-6.86-68.14-10.24-102.21-.56-5.58-1.12-11.16-1.73-16.73-.61-5.6.91-10.44,4.68-14.68C12.87,24.35,20.84,15.25,28.84,6.17,32.43,2.08,36.96.06,42.37.05c41.33-.03,82.66-.09,124-.03,9.03.01,15.3,5.49,16.52,14.49,2.89,21.25,5.53,42.53,8.3,63.8,2.58,19.8,5.18,39.61,7.8,59.4.79,6-.57,11.2-4.74,15.8-7.87,8.67-15.58,17.47-23.25,26.32-4.09,4.72-9.08,6.84-15.32,6.81-20.86-.11-41.73-.04-62.59-.04Zm28.06-48.93h0c17.42.01,34.84.02,52.27.01,8.12,0,11.2-3.3,10.21-11.35-2.72-22.06-5.55-44.11-8.33-66.17-1.69-13.38-3.31-26.76-5.08-40.12-.73-5.53-3.36-7.62-8.91-7.62-34.65-.02-69.29-.04-103.94-.06-7.63,0-10.89,3.5-10.08,11.02,2.08,19.27,4.24,38.53,6.33,57.79,1.74,16.04,3.35,32.1,5.16,48.13.72,6.35,3.19,8.35,9.53,8.36,17.62,0,35.24,0,52.86,0Z"
+        />
+        <path
+          fill="#FFFFFF"
+          d="m121.14,137.68c-17.62,0-35.24,0-52.86,0-6.34,0-8.81-2-9.53-8.36-1.81-16.03-3.43-32.09-5.16-48.13-2.09-19.27-4.25-38.53-6.33-57.79-.81-7.52,2.45-11.03,10.08-11.02,34.65.02,69.29.04,103.94.06,5.55,0,8.18,2.09,8.91,7.62,1.77,13.36,3.39,26.75,5.08,40.12,2.78,22.05,5.62,44.1,8.33,66.17.99,8.05-2.08,11.35-10.21,11.35-17.42,0-34.84,0-52.27,0h0Zm-.54-17.87v-.04c6.89,0,13.78.07,20.66-.02,7.51-.1,12.91-4.01,14.2-10.07,2.11-9.99-4.54-18.56-14.73-18.72-7.87-.12-15.74.05-23.61.1-4.27.02-4.25.03-4.8-4.2-1.87-14.44-3.71-28.88-5.64-43.31-1.19-8.95-9.28-14.6-18.75-13.23-8.45,1.23-12.82,7.77-11.56,17.09,2.61,19.4,5.17,38.8,7.71,58.21.9,6.85,4.84,11.63,11.52,13.38,2.16.57,4.46.74,6.7.78,6.1.1,12.2.03,18.3.03Z"
+        />
+        <path
+          fill="#423939"
+          d="m120.6,119.81c-6.1,0-12.2.07-18.3-.03-2.24-.04-4.55-.21-6.7-.78-6.68-1.75-10.62-6.53-11.52-13.38-2.54-19.41-5.1-38.81-7.71-58.21-1.25-9.32,3.12-15.86,11.56-17.09,9.47-1.37,17.56,4.28,18.75,13.23,1.93,14.43,3.77,28.87,5.64,43.31.55,4.22.53,4.22,4.8,4.2,7.87-.05,15.74-.22,23.61-.1,10.19.16,16.84,8.73,14.73,18.72-1.28,6.07-6.69,9.97-14.2,10.07-6.89.09-13.78.02-20.66.02v.04Z"
+        />
+      </svg>
+    </div>
+    <h2 id="status-heading">Connecting to Melanote...</h2>
+    <p id="status-desc">Finalizing authentication with your browser extension.</p>
+    <div class="spinner" id="spinner"></div>
+  </div>
+  <script type="module" src="./auth/callback.js"></script>
+</body>
+</html>

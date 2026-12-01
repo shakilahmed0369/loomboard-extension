@@ -101,7 +101,7 @@ export default function ClipperSidebar({
             <div className="flex items-center gap-[8px]">
               <BrandLogo size={24} className="shadow-xs" />
               <span style={{ fontSize: '13px', fontWeight: 700, color: '#0F172A', letterSpacing: '-0.01em' }}>
-                Melanote Clipper
+                Loom Board Extension
               </span>
               {queue.length > 0 && (
                 <span

@@ -46,7 +46,7 @@ function setupContextMenu() {
   chrome.contextMenus.removeAll(() => {
     chrome.contextMenus.create({
       id: CONTEXT_MENU_ID,
-      title: 'Save image to Melanote',
+      title: 'Save image to LoomBoard',
       contexts: ['image'],
     });
   });
@@ -236,7 +236,7 @@ async function handleMessage(message: RuntimeMessage, sender: chrome.runtime.Mes
     case 'SAVE_CLIPS': {
       const auth = await getAuthState();
       if (!auth.isAuthenticated || !auth.token) {
-        throw new Error('Not authenticated. Please connect to Melanote.');
+        throw new Error('Not authenticated. Please connect to LoomBoard.');
       }
 
       const queue = await getStoredQueue();

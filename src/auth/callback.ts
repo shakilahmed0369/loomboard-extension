@@ -39,7 +39,7 @@ async function handleAuthCallback() {
     if (userId && userEmail) {
       user = {
         id: parseInt(userId, 10),
-        name: userName ? decodeURIComponent(userName) : 'Melanote User',
+        name: userName ? decodeURIComponent(userName) : 'LoomBoard User',
         email: decodeURIComponent(userEmail),
       };
       await setStoredUser(user);

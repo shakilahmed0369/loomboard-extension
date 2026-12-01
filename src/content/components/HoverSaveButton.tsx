@@ -52,7 +52,7 @@ const HoverSaveButton = forwardRef<HTMLDivElement, HoverSaveButtonProps>(
           type="button"
           onClick={handleClick}
           className={`melanote-compact-save-btn ${isSaved ? 'is-saved' : ''}`}
-          title={isSaved ? 'Saved to queue' : 'Save image to Melanote'}
+          title={isSaved ? 'Saved to queue' : 'Save image to LoomBoard'}
         >
           {isSaved ? (
             <Check

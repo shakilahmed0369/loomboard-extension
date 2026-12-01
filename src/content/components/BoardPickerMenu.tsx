@@ -1,7 +1,7 @@
 import React, { useEffect, useRef } from 'react';
 import { Check } from 'lucide-react';
 import { BoardSummary } from '../../types/clipper';
-import { getBoardStyle } from '../../lib/board-icons';
+import BoardIcon from '../../components/BoardIcon';
 
 interface BoardPickerMenuProps {
   boards: BoardSummary[];
@@ -82,7 +82,6 @@ export default function BoardPickerMenu({
           </div>
         ) : (
           boards.map((b) => {
-            const style = getBoardStyle(b);
             const isSelected = b.id === selectedBoardId;
 
             return (
@@ -104,17 +103,7 @@ export default function BoardPickerMenu({
                 }}
               >
                 {/* 28x28 Board Icon Badge */}
-                <div
-                  className="flex h-[28px] w-[28px] shrink-0 items-center justify-center rounded-[6px] text-[12px] font-bold shadow-xs"
-                  style={{
-                    backgroundColor: style.bgColor,
-                    color: style.textColor,
-                    border: `1px solid ${style.borderColor}`,
-                    lineHeight: 1,
-                  }}
-                >
-                  {style.monogram}
-                </div>
+                <BoardIcon board={b} boxSize={28} iconSize={14} borderRadius={6} />
 
                 <span
                   className="flex-1 truncate"

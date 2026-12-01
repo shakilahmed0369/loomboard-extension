@@ -12,8 +12,8 @@ import {
   RefreshCw,
 } from 'lucide-react';
 import { AuthState, BoardSummary } from '../types/clipper';
-import { getBoardStyle } from '../lib/board-icons';
 import BrandLogo from '../components/BrandLogo';
+import BoardIcon from '../components/BoardIcon';
 
 export default function PopupApp() {
   const [auth, setAuth] = useState<AuthState | null>(null);
@@ -171,7 +171,7 @@ export default function PopupApp() {
         <div className="flex items-center gap-2.5">
           <BrandLogo size={28} className="rounded-md shadow-xs" />
           <div>
-            <h1 className="text-xs font-semibold text-[#0F172A] leading-tight">Melanote Clipper</h1>
+            <h1 className="text-xs font-semibold text-[#0F172A] leading-tight">Loom Board Extension</h1>
             <p className="text-[10px] text-[#64748B] leading-none">Web Inspiration</p>
           </div>
         </div>
@@ -240,7 +240,7 @@ export default function PopupApp() {
               </button>
             </div>
             <div className="mt-2 text-xs font-semibold text-[#0F172A] truncate">
-              {auth.user?.name || 'Melanote User'}
+              {auth.user?.name || 'LoomBoard User'}
             </div>
             <div className="text-[11px] text-[#64748B] truncate">{auth.user?.email}</div>
           </div>
@@ -264,7 +264,6 @@ export default function PopupApp() {
                 <div className="p-3 text-center text-xs text-[#94A3B8]">No boards available</div>
               ) : (
                 boards.map((b) => {
-                  const style = getBoardStyle(b);
                   const isSelected = b.id === selectedBoardId;
                   return (
                     <button
@@ -274,12 +273,7 @@ export default function PopupApp() {
                         isSelected ? 'bg-orange-50/60 font-medium' : ''
                       }`}
                     >
-                      <div
-                        className="flex h-5 w-5 shrink-0 items-center justify-center rounded text-[10px] font-bold shadow-xs"
-                        style={{ backgroundColor: style.bgColor, color: style.textColor }}
-                      >
-                        {style.monogram}
-                      </div>
+                      <BoardIcon board={b} boxSize={20} iconSize={11} borderRadius={4} />
                       <span className="flex-1 truncate text-[#1E293B]">{b.title}</span>
                       {isSelected && <Check className="h-3.5 w-3.5 text-[#F05A28]" />}
                     </button>
@@ -303,7 +297,7 @@ export default function PopupApp() {
               onClick={handleOpenMelanote}
               className="w-full flex items-center justify-center gap-1.5 rounded-lg border border-[#E2E4E8] py-1.5 px-3 text-xs text-[#475569] hover:bg-[#F8FAFC] transition-colors"
             >
-              <span>Open Melanote Workspace</span>
+              <span>Open LoomBoard Workspace</span>
               <ExternalLink className="h-3 w-3" />
             </button>
           </div>
@@ -317,7 +311,7 @@ export default function PopupApp() {
               <span>Not Connected</span>
             </div>
             <p className="mt-2 text-xs text-[#64748B]">
-              Connect to your Melanote account to clip images, notes, and links from any webpage.
+              Connect to your LoomBoard account to clip images, notes, and links from any webpage.
             </p>
           </div>
 
@@ -326,7 +320,7 @@ export default function PopupApp() {
             onClick={handleWebSync}
             className="w-full flex items-center justify-center gap-2 rounded-lg bg-[#F05A28] py-2.5 px-4 text-xs font-semibold text-white shadow-sm hover:bg-[#E04D1B] transition-colors"
           >
-            <span>Sync with Melanote Web</span>
+            <span>Sync with LoomBoard Web</span>
             <ExternalLink className="h-3.5 w-3.5" />
           </button>
 

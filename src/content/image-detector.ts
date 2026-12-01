@@ -41,6 +41,7 @@ export function isMelanoteSite(serverUrl?: string, locationHostname?: string, do
     if (
       d.querySelector('meta[name="melanote-app"]') ||
       d.querySelector('meta[name="application-name"][content="Melanote"]') ||
+      d.querySelector('meta[name="application-name"][content="LoomBoard"]') ||
       d.querySelector('[data-melanote-canvas]') ||
       d.querySelector('.canvas-viewport') ||
       d.querySelector('[data-page*="board/"]') ||

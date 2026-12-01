@@ -18,6 +18,7 @@
 
 ## Table of Contents
 
+- [Screenshots](#screenshots)
 - [Features](#features)
 - [How Sync Works](#how-sync-works)
 - [Tech Stack](#tech-stack)
@@ -28,6 +29,14 @@
   - [3. Load the Extension in Your Browser](#3-load-the-extension-in-your-browser)
 - [Scripts](#scripts)
 - [Backend & Real-Time Configuration](#backend--real-time-configuration)
+
+---
+
+## Screenshots
+
+| Clipper Sidebar & Board Picker | Extension Popup |
+| :---: | :---: |
+| <img src="docs/screenshots/clipper-sidebar.png" alt="Loom Board Extension Clipper Sidebar and Board Picker" width="540" /> | <img src="docs/screenshots/popup.png" alt="Loom Board Extension Popup" width="260" /> |
 
 ---
 
